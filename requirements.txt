@@ -1,1 +1,3 @@
 pydantic >=2.13.5
+boto3 >=1.43.109
+botocore >=1.43.109
